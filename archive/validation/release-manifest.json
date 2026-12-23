@@ -1,6 +1,6 @@
 {
-  "releaseDate": "2026-11-23",
-  "version": "2.0.0",
+  "releaseDate": "2026-12-23",
+  "version": "2.0.1",
   "classification": "Public",
   "pbitPurviewLabelRetained": null,
   "pbitLabelNote": "Power BI sensitivity labels apply to PBIX files and are not retained in PBIT exports.",
@@ -10,10 +10,10 @@
     "scope": "Documentation, interpretation guide, walkthrough, preview image, and sample CSVs"
   },
   "report": {
-    "validationStatus": "The canonical PBIT passed package preservation, strict metadata, dependency, and 47 native Power Query assertions. Desktop rendering and interaction acceptance remain inherited from the unchanged report package."
+    "validationStatus": "The canonical PBIT passed package preservation, strict metadata, dependency, and Formula Firewall staging checks. All 293 report entries remain byte-identical to version 2.0.0. Desktop rendering and interaction acceptance remain inherited from the unchanged report package."
   },
   "validation": {
-    "fileCopies": "Canonical PBIT is an exact byte copy of the validated CoworkSuperUserV2 publication artifact.",
+    "fileCopies": "Canonical PBIT is an exact byte copy of the validated Formula Firewall fix artifact.",
     "repositoryValidation": "Passed tools/validate.ps1: historical PBIP and glossary checks, current artifact hashes, and PBIT cache, saved-parameter, and selected private-path checks. Does not verify current report rendering or PBIX privacy.",
     "pbitDataFolder": "No populated recognized source parameter detected by repository validator",
     "pbitDataModelCache": false,
@@ -32,8 +32,8 @@
   "artifacts": [
     {
       "path": "CoworkSuperUser.pbit",
-      "bytes": 569798,
-      "sha256": "2D73F068C67B2FAED08E085164BFF922078318769CB02D55DCF9357B9ACA9A47"
+      "bytes": 484318,
+      "sha256": "399C553C751950EC4DE950782762A2AC7AAEDD1C6B2A9DA19CA361C7B22496AF"
     },
     {
       "path": "CoworkSuperUser.pbix",
