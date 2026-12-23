@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased - 2026-12-23
+
+- Corrected the optional people-data query staging to prevent Power Query's
+	Formula Firewall from blocking refresh under standard privacy isolation.
+- Preserved all report pages, visuals, measures, relationships, formatting,
+	bookmarks, navigation, and existing source behavior.
+
 ## Unreleased - 2026-11-23
 
 - Updated the canonical template to support both `cowork*` and
